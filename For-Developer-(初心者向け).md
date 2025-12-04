@@ -42,6 +42,8 @@ VS Code (正式名称: Visual Studio Code) とは、高機能なエディタで�
 極論メモ帳でも編集できますが、しっかりと開発するときには必須級のエディタです。<br>
 
 VS Codeでは、拡張機能を入れることでより便利にできます。<br>
+左側のサイドバーから、拡張機能を開きます (↓アイコン)。<br>
+![GitHub Expations](imgs/expantion.png)
 
 Prologueの編集 (i.e. C++のコーディング・デバッグ) に最低限必要な拡張機能を以下に列挙します:
 - **Japanese Language Pack for Visual Studio Code**
@@ -63,9 +65,7 @@ Prologueの編集 (i.e. C++のコーディング・デバッグ) に最低限必
     学生の内は申請すればGitHub Copilotを無料で使えます。<br>
     無料で高機能なAIを使えるので、興味ある方は調べてみてください。
 - **Codex – OpenAI’s coding agent**
-  - (ChatGPTを契約している
-<img width="65" height="68" alt="スクリーンショット 2025-12-04 130631" src="https://github.com/user-attachments/assets/82496e39-d0fe-4775-a1c4-2ff89d594fdd" />
-なら) Codexを使えるようにする
+  - (ChatGPTを契約しているなら) Codexを使えるようにする
 - **Claude Code for VS Code**
   - (Claudeを契約しているなら) Claudeを使えるようにする
 
@@ -79,7 +79,7 @@ Prologueの編集 (i.e. C++のコーディング・デバッグ) に最低限必
 - **MSVC** (Microsoft Visual C++)
 
 
-筆者 (kuma003) のおススメはMSVCです。<br>
+筆者 (kuma003) のおススメは**MSVC**です。<br>
 ただし、高機能な分若干容量を必要とするので環境と要相談です（約10GB）。<br>
 また、Windows以外には非対応です (Microsoftはケチだね)。
 
@@ -98,9 +98,26 @@ VS Community自体も優れた機能を持つエディタですが、高機能�
 インストールするのは、**C++によるデスクトップ開発** だけでokです。
 
 
+#### 1.5.2. GCC
+GCCはフリーで使えるコンパイラです。<br>
 
+- **Windows**<br>
+[この記事](https://qiita.com/yomei_o/items/2e706a5fa3ac5ffc3a50)に従ってインストールを進めてください。<br>
+インストールする場所は、Cドライブ直下でなくてもよいですが、日本語が混じらないパスが望ましいです (例えばC:/Users/Username)。
 
+- **Mac**<br>
+[この記事](https://qiita.com/DaikiSuyama/items/09f5aa399aad37783146)に従ってインストールを進めてください。<br>
+(未検証ですが、)『[3] GCC環境への切り替え』以降はやらなくても大丈夫です。
 
+- **Linux**<br>
+  ```{Bash}
+  sudo apt install build-essential
+  ```
+  でインストールできます。
 
+#### 1.5.3. Clang
+**Windows**向けのセットアップは筆者が動作確認できなかったため、省略します。<br>
+
+**Mac**環境では最初から入っているのでセットアップは不要です。
 
 
