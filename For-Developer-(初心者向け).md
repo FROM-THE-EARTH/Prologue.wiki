@@ -213,13 +213,18 @@ git clone https://github.com/FROM-THE-EARTH/Prologue.git
 ### 2.4. コンパイルしてみる
 それではまず初めに、コンパイルが上手くいくかを確認しましょう。<br>
 vs codeの章で紹介した拡張機能がすべて入っていれば、左下に↓のように表示されているはずです。<br>
+
 ![run cmake extention](imgs/run_cmake.png)
+
 ▷ (右の三角) ボタンをクリックします。<br>
 コンパイラの一覧が表示されるので (下図)、適当なコンパイラを開きます。<br>
+
 ![Select Compiler](imgs/compilers.png)
+
 Windowsなら **Visual Studio Build Tools** のどれかを、Macなら**Clang**のどれかを選択しておけばokです。<br>
 
 途中で変更する場合は、左のメニューバーからcmakeの拡張機能を開き、構成からキットの選択をクリックすると変更できます。<br>
+
 ![cmake extention](imgs/cmake_extention.png)
 
 
