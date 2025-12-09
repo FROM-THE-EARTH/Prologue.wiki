@@ -163,10 +163,14 @@ Prologueでは、mainブランチに変更が生じるとGitHub Actionsによっ
 マージリクエストとは、特定の人にプログラムのチェックをお願いし、問題なければその人にマージしてもらいます (権限があれば自分でチェックしてマージすることもできます)。<br
 
 ブランチを切るには、ブラウザで[Prologue](https://github.com/FROM-THE-EARTH/Prologue)のページで **mian**とかかれたボタンをクリックします。
+
 ![Branch button](imgs/make_branch.png)
+
 **View all branch**をクリックすると、ブランチの一覧を確認できます。<br>
 **New brach**というボタンをクリックすると、新規にブランチを作成できます。<br>
+
 ![Create new branch](imgs/create_new_branch.png)
+
 ブランチの名前と元となるブランチ (通常develop) を選択して作成します。
 
 ### 2.2. クローンする
