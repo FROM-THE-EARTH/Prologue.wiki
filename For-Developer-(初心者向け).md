@@ -36,8 +36,8 @@ GitをDLしたら、**Git Bash** を開きます。<br>
 黒い画面が出てきたら、以下のように入力してGitにユーザー情報を登録します。<br>
 基本GitHubと同一の情報を入れればokです。
 ```{Git Bash}
-git config user.name <自分のユーザー名>
-git config user.email <自分のメールアドレス>
+git config --global user.name <自分のユーザー名>
+git config --global user.email <自分のメールアドレス>
 ```
 登録したユーザー情報は次のコマンドで確認できます。
 ```{Git Bash}
@@ -102,13 +102,16 @@ PCにLinuxを入れている逸般の誤家庭の方は自分で頑張ってく�
 VS Code (正式名称: Visual Studio Code) とは、高機能なエディタです。<br>
 極論メモ帳でも編集できますが、しっかりと開発するときには必須級のエディタです。<br>
 
-VS Codeでは、拡張機能を入れることでより便利にできます。<br>
+まずはじめに日本語化をします。<br>
+画面上部のメニューから「**view**」->「**Command Pallette**」を選択し、コマンドパレットを開きます。<br>
+コマンドパレットが表示されたら、「**language**」と入力し、表示された「**Configure Display Language**」を選択します。<br>
+表示する言語を選べるので、**日本語** (ないし希望する言語) を選択すればokです。
+
+また、VS Codeでは拡張機能を入れることでより便利にできます。<br>
 左側のサイドバーから、拡張機能を開きます (↓アイコン)。<br>
 ![GitHub Expations](imgs/expantion.png)
 
 Prologueの編集 (i.e. C++のコーディング・デバッグ) に最低限必要な拡張機能を以下に列挙します:
-- **Japanese Language Pack for Visual Studio Code**
-  - 日本語化
 - **C/C++**
   - C/C++に対応させる
 - **C/C++ Extension Pack**
